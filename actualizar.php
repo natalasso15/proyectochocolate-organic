@@ -1,0 +1,1 @@
+$conn->query("UPDATE productos SET precio=8000 WHERE id_producto=1");
